@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(to right, #2193b0, #6dd5ed);
+            min-height: 100vh;
+        }
+
+        .header {
+            background: #0b4f6c;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .profile-container {
+            background: white;
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 3px solid #0b4f6c;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #0b4f6c;
+            margin-bottom: 20px;
+        }
+
+        .field {
+            text-align: left;
+            margin-bottom: 12px;
+        }
+
+        .field label {
+            font-size: 14px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .field input {
+            width: 100%;
+            padding: 8px;
+            font-size: 14px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        .buttons button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .save {
+            background: green;
+            color: white;
+        }
+
+        .edit {
+            background: #0b4f6c;
+            color: white;
+        }
+
+        .back {
+            background: crimson;
+            color: white;
+        }
+
+        .buttons button:hover {
+            opacity: 0.9;
+        }
+
+        .msg {
+            margin-top: 15px;
+            color: green;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        👤 My Profile
+    </div>
+
+    <div class="profile-container">
+
+        <img src="https://tse3.mm.bing.net/th/id/OIP.zHP0PPcy4qmJZk2CXx0YFgAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" class="profile-pic">
+
+        <h3>Student Information</h3>
+
+        <div class="field">
+            <label>Full Name</label>
+            <input type="text" id="name" value="Suraj Dutta" disabled>
+        </div>
+
+        <div class="field">
+            <label>Class</label>
+            <input type="text" id="class" value="UG 2nd Year" disabled>
+        </div>
+
+        <div class="field">
+            <label>College</label>
+            <input type="text" id="College" value="MPC AUTONOMOUS COLLEGE" disabled>
+        </div>
+
+        <div class="field">
+            <label>Email</label>
+            <input type="email" id="email" value="surajdutta@gmail.com" disabled>
+        </div>
+
+        <div class="field">
+            <label>Mobile Number</label>
+            <input type="text" id="mobile" value="9337276243" disabled>
+        </div>
+
+        <div class="buttons">
+            <button class="edit" onclick="enableEdit()">Edit</button>
+            <button class="save" onclick="saveProfile()">Save</button>
+            <button class="back" onclick="goBack()">⬅ Back</button>
+        </div>
+
+        <div class="msg" id="msg"></div>
+
+    </div>
+
+    <script>
+        function enableEdit() {
+            document.getElementById("name").disabled = false;
+            document.getElementById("class").disabled = false;
+            document.getElementById("school").disabled = false;
+            document.getElementById("email").disabled = false;
+            document.getElementById("mobile").disabled = false;
+
+            document.getElementById("msg").innerText = "✏️ You can now edit your profile.";
+        }
+
+        function saveProfile() {
+            document.getElementById("name").disabled = true;
+            document.getElementById("class").disabled = true;
+            document.getElementById("school").disabled = true;
+            document.getElementById("email").disabled = true;
+            document.getElementById("mobile").disabled = true;
+
+            document.getElementById("msg").innerText = "✅ Profile saved successfully!";
+        }
+
+        function goBack() {
+            window.location.href = "Student Dashboard.html";
+        }
+    </script>
+
+</body>
+</html>

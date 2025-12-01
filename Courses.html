@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Courses</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            min-height: 100vh;
+        }
+
+        .header {
+            background: #9c2f12;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: #5a1f0c;
+        }
+
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: scale(1.05);
+        }
+
+        .course-card h3 {
+            color: #9c2f12;
+            margin-bottom: 10px;
+        }
+
+        .course-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .course-card button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            background: #9c2f12;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .course-card button:hover {
+            background: #6f1b05;
+        }
+
+        .back {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .back button {
+            padding: 10px 30px;
+            border: none;
+            background: #333;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .back button:hover {
+            background: black;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    📚 My Courses
+</div>
+
+<div class="container">
+
+    <div class="title">
+        Select a subject or language to start learning
+    </div>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <h3>Mathematics</h3>
+            <p>Numbers, algebra, and basic problem solving.</p>
+            <button onclick="startCourse('Mathematics')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Computer</h3>
+            <p>Basic computer knowledge and digital skills.</p>
+            <button onclick="startCourse('Computer')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Science</h3>
+            <p>Physics, Chemistry, and Biology simplified.</p>
+            <button onclick="startCourse('Science')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Social Science</h3>
+            <p>History, Geography, and Civics.</p>
+            <button onclick="startCourse('Social Science')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>English</h3>
+            <p>Grammar, reading, writing, and speaking.</p>
+            <button onclick="startCourse('English')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Hindi</h3>
+            <p>हिंदी भाषा, व्याकरण और लेखन।</p>
+            <button onclick="startCourse('Hindi')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Odia</h3>
+            <p>ଓଡ଼ିଆ ଭାଷା, ବ୍ୟାକରଣ ଓ ଲେଖନ।</p>
+            <button onclick="startCourse('Odia')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Bengali</h3>
+            <p>বাংলা ভাষা, ব্যাকরণ এবং রচনা।</p>
+            <button onclick="startCourse('Bengali')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Urdu</h3>
+            <p>اردو زبان، قواعد اور تحریر۔</p>
+            <button onclick="startCourse('Urdu')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Tamil</h3>
+            <p>தமிழ் மொழி, இலக்கணம் மற்றும் எழுத்து.</p>
+            <button onclick="startCourse('Tamil')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Telugu</h3>
+            <p>తెలుగు భాష, వ్యాకరణం మరియు రచన.</p>
+            <button onclick="startCourse('Telugu')">Start Learning</button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="back">
+    <button onclick="goBack()">⬅ Back to Dashboard</button>
+</div>
+
+<script>
+    function startCourse(courseName) {
+        alert("You selected: " + courseName);
+        // Connect this to lessons page later
+        // window.location.href = "lessons.html";
+    }
+
+    function goBack() {
+        window.location.href = "Student Dashboard.html";
+    }
+</script>
+
+</body>
+</html>
